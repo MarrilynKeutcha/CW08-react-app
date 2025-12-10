@@ -1,0 +1,21 @@
+import React, { Component } from 'react';
+import './App.css';
+import HelloWorld from './HelloWorld';
+import Counter from './Counter';
+
+class App extends Component {
+    render() {
+        return (
+            <div className="App">
+                <h2>CW08 React Assignment</h2>
+                
+                <HelloWorld name="[Marrilyn Keutcha]" /> 
+                <hr />
+
+                <Counter />
+            </div>
+        );
+    }
+}
+
+export default App;
